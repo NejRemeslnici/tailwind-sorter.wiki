@@ -8,8 +8,8 @@ The sections in the [YAML config file](https://github.com/NejRemeslnici/tailwin
     - `file_extension` - determines for which files this regex will be applied
     - `class_prefix` - the prefix that is present before each class (can be empty)
     - `class_splitter` - the char / string that is used to join the classes into the sequence (can be empty)
-- **variants_order** - if a class contains multiple variants (e.g. `hover:sm:block`), the variants themselves will be reordered according to this list
-- **classes_order** - determines the order of the classes themselves
+- `**variants_order**` - if a class contains multiple variants (e.g. `hover:sm:block`), the variants themselves will be reordered according to this list
+- `**classes_order**` - determines the order of the classes themselves
   - if the classes are filed into groups here, the classes with variants will be ordered last in the given group
   - if you always want the variants to be ordered last, just dump all classes to one big group here
   
