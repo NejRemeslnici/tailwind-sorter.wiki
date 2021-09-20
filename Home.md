@@ -1,4 +1,4 @@
-Welcome to the Tailwind sorter wiki!
+**Welcome to the Tailwind sorter wiki!**
 
 
 ### Integrating with IDEs / editors
