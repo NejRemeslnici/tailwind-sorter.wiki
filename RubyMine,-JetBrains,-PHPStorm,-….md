@@ -28,6 +28,6 @@ Now, whenever you make a change to any file conforming to the ”File type“ se
 
 #### Undo does not work properly
 
-After the script is run on a changed file, sometimes the `ctrl+z` (Undo) action does not work properly as when you undo the changes, the script is immediately run again, rewriting your changes again. To fix this behavior, go to the main Settings ⟶ Appearance & Behavior ⟶ System Settings ⟶ the Autosave section ⟶ and un-check the "Save files when switching to a different application" checkbox.
+After the script is run on a changed file, sometimes the `ctrl+z` (Undo) action does not work properly, since when you undo the changes, the script is immediately run again, redoing the changes. To fix this behavior, go to the main Settings ⟶ Appearance & Behavior ⟶ System Settings ⟶ the Autosave section ⟶ and un-check the "Save files when switching to a different application" checkbox.
 
 The downside of this fix is that now the currently edited file is not auto-saved by the IDE whenever you switch to a different application.
