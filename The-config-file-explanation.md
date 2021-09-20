@@ -3,7 +3,7 @@ The sections in the [YAML config file](https://github.com/NejRemeslnici/tailwin
 - **`regexes`** - the regular expressions needed to match the classes in files; there may be any number of them in the config file and the script will first select those regexes that are configured for the current file extension
   - the regex should always include the following [named groups](https://www.regular-expressions.info/named.html):
     - `before` - optionally matches something that must be present on the line before the classes sequence itself; this group can be empty and will be echoed on the output, unchanged
-    - `classes` - this group matches the sequence of classes itself
+    - `classes` - this group matches the sequence of classes itself; this part of the regex will be substituted with reordered classes
   - the regex configuration:
     - `file_extension` - determines for which files this regex will be applied
     - `class_prefix` - the prefix that is present before each class (can be empty)
