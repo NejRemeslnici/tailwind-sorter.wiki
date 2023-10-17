@@ -25,7 +25,7 @@ if Rails.env.development?
 end
 ```
 
-For some editors / IDEs, this is all that is needed for the tailwind classes to be automatically sorted on save. For example, **VS Code** reflects external changes to editor files instantly. On the other hand, Rubymine at al [does not](https://intellij-support.jetbrains.com/hc/en-us/community/posts/4419958294802-How-to-auto-reload-file-after-external-changes) and you have to either use the _File ⟶ Reload All from Disk_ action (`ctrl + alt + y`) or use a File watcher plugin, see below.
+For some editors / IDEs, this is all that is needed for the tailwind classes to be automatically sorted on save. For example, **VSCode** reflects external changes to editor files instantly. On the other hand, Rubymine at al [does not](https://intellij-support.jetbrains.com/hc/en-us/community/posts/4419958294802-How-to-auto-reload-file-after-external-changes) and you have to either use the _File ⟶ Reload All from Disk_ action (`ctrl + alt + y`) or use a File watcher plugin, see below.
 
 ### Using file watchers integrated in Editors / IDEs
 
