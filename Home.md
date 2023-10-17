@@ -6,7 +6,7 @@ There are several options to run the sorter from your IDE. All of them use some 
 
 ### Using the `listen` gem (Ruby on Rails)
 
-One option is to leverage the [listen gem](https://github.com/guard/listen) which is also by default available in Ruby on Rails. For example, in Ruby on Rails, you can add an initializer to watch for your views and run the sorter upon change:
+One option is to leverage the [listen gem](https://github.com/guard/listen) which is also by default available in Ruby on Rails. For example, in Ruby on Rails, you can add an [initializer](https://guides.rubyonrails.org/configuring.html#using-initializer-files) to watch for your views and run the sorter upon change:
 
 ```rb
 # config/initializers/tailwind_sorter_listener.rb
