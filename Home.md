@@ -9,6 +9,8 @@ There are several options to run the sorter from your IDE. All of them use some 
 One option is to leverage the [listen gem](https://github.com/guard/listen) which is also by default available in Ruby on Rails. For example, in Ruby on Rails, you can add an initializer to watch for your views and run the sorter upon change:
 
 ```rb
+# config/initializers/tailwind_sorter_listener.rb
+
 if Rails.env.development?
   require "listen"
   require "tailwind_sorter"
