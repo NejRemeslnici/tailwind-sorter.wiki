@@ -8,13 +8,13 @@ The File Watcher plugin allows calling the Tailwind sorter automatically upon sa
   ![Installing File Watchers plugin](images/tw_sorter_file_watchers.png)
 
 2. Go to **Tools ⟶ File Watchers** section of the main Preferences and add a new File Watcher with the following settings:
-  ![Setting up the File Watcher](images/tw_sorter_watcher_dialog.png)
+  ![image](https://github.com/NejRemeslnici/tailwind-sorter/assets/462701/7484482b-253f-4732-8706-88e582363fd0)
 
   - click the `"+"` symbol to add a new file watcher
   - name it e.g. "Tailwind Sorter"
   - set the **File type** according to your needs; by default, Tailwind sorter supports Slim templates
   - set the **Scope** to **Project files** so that changes in any relevant file across the whole project triggers the file watcher
-  - set the **Program** to the path to `tailwind_sorter.rb` script, e.g. to `$ProjectFileDir$/bin/tailwind_sorter.rb`
+  - set the **Program** to the path to `tailwind_sorter` binstub
   - set the **Arguments** to `$FilePath$`, i.e. to the name of the edited file
   - we recommend to un-check the checkboxes ”Auto-save the edited files to trigger the watcher“ and ”Trigger the watcher on external changes“ to prevent ”random“ run-loops in certain scenarios
   - set the **Show console** parameter to ”On Error“; the ”Always“ option is helpful if you want to debug / develop the script itself
