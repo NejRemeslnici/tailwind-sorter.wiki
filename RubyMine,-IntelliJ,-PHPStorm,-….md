@@ -14,7 +14,7 @@ The File Watcher plugin allows calling the Tailwind sorter automatically upon sa
   - name it e.g. "Tailwind Sorter"
   - set the **File type** according to your needs; by default, Tailwind sorter supports Slim templates
   - set the **Scope** to **Project files** so that changes in any relevant file across the whole project triggers the file watcher
-  - set the **Program** to the path to `tailwind_sorter` binstub
+  - set the **Program** to the path to `tailwind_sorter` binstub, i.e. something like `tailwind_sorter` if you have it accessible from `$PATH` or `$ProjectFileDir$/bin/tailwind_sorter` otherwise
   - set the **Arguments** to `$FilePath$`, i.e. to the name of the edited file
   - we recommend to un-check the checkboxes ”Auto-save the edited files to trigger the watcher“ and ”Trigger the watcher on external changes“ to prevent ”random“ run-loops in certain scenarios
   - set the **Show console** parameter to ”On Error“; the ”Always“ option is helpful if you want to debug / develop the script itself
