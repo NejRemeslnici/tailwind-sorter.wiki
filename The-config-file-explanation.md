@@ -11,6 +11,7 @@ The sections in the [YAML config file](https://github.com/NejRemeslnici/tailwin
   - we heartily recommend using **[Rubular](https://rubular.com/)** to test your updated regular expressions
 - **`variants_order`** - if a class contains multiple variants (e.g. `hover:sm:block`), the variants themselves will be reordered according to this list
 - **`classes_order`** - determines the order of the classes themselves
+  - the classes can be specified either as strings or as regular expressions (useful for covering multiple similar variants of a class name)
   - if the classes are filed into groups here, the classes with variants will be ordered last in the given group
   - if you always want the variants to be ordered last, just dump all classes to one big group here
   
